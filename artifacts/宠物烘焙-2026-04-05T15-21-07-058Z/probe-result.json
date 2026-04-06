@@ -1,0 +1,864 @@
+{
+  "topic": "宠物烘焙",
+  "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%AE%A0%E7%89%A9%E7%83%98%E7%84%99&source=web_search_result_notes",
+  "finalUrl": "https://www.xiaohongshu.com/website-login/error?redirectPath=https://www.xiaohongshu.com/search_result/?keyword=%E5%AE%A0%E7%89%A9%E7%83%98%E7%84%99&source=web_search_result_notes&type=51&uuid=38c38d02-64e3-404d-bcb8-c22ccd760eef&error_code=300012&error_msg=IP%E5%AD%98%E5%9C%A8%E9%A3%8E%E9%99%A9%EF%BC%8C%E8%AF%B7%E5%88%87%E6%8D%A2%E5%8F%AF%E9%9D%A0%E7%BD%91%E7%BB%9C%E7%8E%AF%E5%A2%83%E5%90%8E%E9%87%8D%E8%AF%95",
+  "title": "安全限制",
+  "pageSignals": {
+    "url": "https://www.xiaohongshu.com/website-login/error?redirectPath=https://www.xiaohongshu.com/search_result/?keyword=%E5%AE%A0%E7%89%A9%E7%83%98%E7%84%99&source=web_search_result_notes&type=51&uuid=38c38d02-64e3-404d-bcb8-c22ccd760eef&error_code=300012&error_msg=IP%E5%AD%98%E5%9C%A8%E9%A3%8E%E9%99%A9%EF%BC%8C%E8%AF%B7%E5%88%87%E6%8D%A2%E5%8F%AF%E9%9D%A0%E7%BD%91%E7%BB%9C%E7%8E%AF%E5%A2%83%E5%90%8E%E9%87%8D%E8%AF%95",
+    "title": "安全限制",
+    "bodyTextLength": 41,
+    "bodyHtmlLength": 1315,
+    "readyState": "complete"
+  },
+  "cards": [],
+  "steps": [
+    {
+      "name": "open-home",
+      "ok": true,
+      "startedAt": "2026-04-05T15:21:07.639Z",
+      "finishedAt": "2026-04-05T15:21:10.992Z",
+      "value": {
+        "status": 200,
+        "url": "https://www.xiaohongshu.com/explore"
+      }
+    },
+    {
+      "name": "open-search",
+      "ok": true,
+      "startedAt": "2026-04-05T15:21:13.994Z",
+      "finishedAt": "2026-04-05T15:21:30.792Z",
+      "value": {
+        "status": 200,
+        "url": "https://www.xiaohongshu.com/website-login/error?redirectPath=https://www.xiaohongshu.com/search_result/?keyword=%E5%AE%A0%E7%89%A9%E7%83%98%E7%84%99&source=web_search_result_notes&type=51&uuid=38c38d02-64e3-404d-bcb8-c22ccd760eef&error_code=300012&error_msg=IP%E5%AD%98%E5%9C%A8%E9%A3%8E%E9%99%A9%EF%BC%8C%E8%AF%B7%E5%88%87%E6%8D%A2%E5%8F%AF%E9%9D%A0%E7%BD%91%E7%BB%9C%E7%8E%AF%E5%A2%83%E5%90%8E%E9%87%8D%E8%AF%95"
+      }
+    },
+    {
+      "name": "inspect-page",
+      "ok": true,
+      "startedAt": "2026-04-05T15:21:38.793Z",
+      "finishedAt": "2026-04-05T15:21:38.800Z",
+      "value": {
+        "url": "https://www.xiaohongshu.com/website-login/error?redirectPath=https://www.xiaohongshu.com/search_result/?keyword=%E5%AE%A0%E7%89%A9%E7%83%98%E7%84%99&source=web_search_result_notes&type=51&uuid=38c38d02-64e3-404d-bcb8-c22ccd760eef&error_code=300012&error_msg=IP%E5%AD%98%E5%9C%A8%E9%A3%8E%E9%99%A9%EF%BC%8C%E8%AF%B7%E5%88%87%E6%8D%A2%E5%8F%AF%E9%9D%A0%E7%BD%91%E7%BB%9C%E7%8E%AF%E5%A2%83%E5%90%8E%E9%87%8D%E8%AF%95",
+        "title": "安全限制",
+        "bodyTextLength": 41,
+        "bodyHtmlLength": 1315,
+        "readyState": "complete"
+      }
+    },
+    {
+      "name": "collect-cards",
+      "ok": true,
+      "startedAt": "2026-04-05T15:21:38.800Z",
+      "finishedAt": "2026-04-05T15:21:38.822Z",
+      "value": []
+    }
+  ],
+  "consoleMessages": [
+    {
+      "type": "info",
+      "text": "框架和 SDK 输出的日志默认不展示，可在框架配置文件中设置开启，详见 https://doc.weixin.qq.com/doc/w3_AWkASAb9APAr8IdJI5VS0OyqetUE6?scode=ANAAyQcbAAgB8qKjm9AWkASAb9APA"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "error",
+      "text": "Hydration completed but contains mismatches."
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "log",
+      "text": "Service Worker registered success with scope: https://www.xiaohongshu.com/"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "info",
+      "text": "框架和 SDK 输出的日志默认不展示，可在框架配置文件中设置开启，详见 https://doc.weixin.qq.com/doc/w3_AWkASAb9APAr8IdJI5VS0OyqetUE6?scode=ANAAyQcbAAgB8qKjm9AWkASAb9APA"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "error",
+      "text": "Access to XMLHttpRequest at 'http://edith.xiaohongshu.com/api/sns/web/v2/user/me' from origin 'http://www.xiaohongshu.com' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource."
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "type": "error",
+      "text": "Access to XMLHttpRequest at 'http://edith.xiaohongshu.com/api/sns/web/v2/user/me' from origin 'http://www.xiaohongshu.com' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource."
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "type": "error",
+      "text": "Access to XMLHttpRequest at 'http://edith.xiaohongshu.com/api/sns/web/v2/user/me' from origin 'http://www.xiaohongshu.com' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource."
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "type": "error",
+      "text": "Access to XMLHttpRequest at 'http://edith.xiaohongshu.com/api/sns/web/v1/search/recommend?keyword=%E5%AE%A0%E7%89%A9%E7%83%98%E7%84%99' from origin 'http://www.xiaohongshu.com' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource."
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "type": "info",
+      "text": "框架和 SDK 输出的日志默认不展示，可在框架配置文件中设置开启，详见 https://doc.weixin.qq.com/doc/w3_AWkASAb9APAr8IdJI5VS0OyqetUE6?scode=ANAAyQcbAAgB8qKjm9AWkASAb9APA"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "error",
+      "text": "Access to XMLHttpRequest at 'http://edith.xiaohongshu.com/api/sns/web/v2/user/me' from origin 'http://www.xiaohongshu.com' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource."
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "type": "error",
+      "text": "Access to XMLHttpRequest at 'http://edith.xiaohongshu.com/api/sns/web/v2/user/me' from origin 'http://www.xiaohongshu.com' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource."
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "type": "info",
+      "text": "框架和 SDK 输出的日志默认不展示，可在框架配置文件中设置开启，详见 https://doc.weixin.qq.com/doc/w3_AWkASAb9APAr8IdJI5VS0OyqetUE6?scode=ANAAyQcbAAgB8qKjm9AWkASAb9APA"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "log",
+      "text": "Service Worker registered success with scope: https://www.xiaohongshu.com/"
+    },
+    {
+      "type": "error",
+      "text": "TypeError: i is not a function\n    at https://www.xiaohongshu.com/search_result/?keyword=%E5%AE%A0%E7%89%A9%E7%83%98%E7%84%99&source=web_search_result_notes&type=51:1:4568"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 461 ()"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "type": "warning",
+      "text": "get racing error"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 461 ()"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 461 ()"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm performance metric] paintTiming"
+    },
+    {
+      "type": "log",
+      "text": "{measurement_name: paintTiming, measurement_data: Object}"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm performance metric] visualStability"
+    },
+    {
+      "type": "log",
+      "text": "{measurement_name: visualStability, measurement_data: Object}"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "log",
+      "text": "Error"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] anti_spam_ds_fail"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] httpRequestTiming"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] infra_sec_web_api_walify"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] httpRequestTiming"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] httpRequestTiming"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] infra_sec_web_api_walify"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] infra_sec_web_api_walify"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] infraBrowserResourceTiming"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] infraBrowserResourceTiming"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] infraBrowserResourceTiming"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] infraBrowserResourceTiming"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] infraBrowserResourceTiming"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] infraBrowserResourceTiming"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] infraBrowserResourceTiming"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] infraBrowserResourceTiming"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] infraBrowserResourceTiming"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] infraBrowserResourceTiming"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] infraBrowserResourceTiming"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] infraBrowserResourceTiming"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] infraBrowserResourceTiming"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] infraBrowserResourceTiming"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] infraBrowserResourceTiming"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] infraBrowserResourceTiming"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] httpRequestTiming"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] httpRequestTiming"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] browserMemory"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] browserNetwork"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] browserNavigationTiming"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    },
+    {
+      "type": "startGroupCollapsed",
+      "text": "[apm] browserRenderTimes"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    }
+  ],
+  "pageErrors": [],
+  "failedRequests": [
+    {
+      "url": "http://edith.xiaohongshu.com/api/sns/web/v2/user/me",
+      "method": "GET",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://edith.xiaohongshu.com/api/sns/web/v2/user/me",
+      "method": "GET",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://edith.xiaohongshu.com/api/sns/web/v2/user/me",
+      "method": "GET",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://edith.xiaohongshu.com/api/sns/web/v1/search/recommend?keyword=%E5%AE%A0%E7%89%A9%E7%83%98%E7%84%99",
+      "method": "GET",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://edith.xiaohongshu.com/api/sns/web/v1/system/config",
+      "method": "GET",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://edith.xiaohongshu.com/api/sns/web/v1/board/user?user_id=&num=15&page=1",
+      "method": "GET",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://fe-static.xhscdn.com/formula-static/xhs-pc-web/public/resource/js/async/1019.14fa7137.js",
+      "method": "GET",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://picasso-static.xiaohongshu.com/fe-platform/879b789b01030ed45ce198de8229cab980bc176f.png",
+      "method": "GET",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://as.xiaohongshu.com/api/sec/v1/sbtsource",
+      "method": "POST",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://edith.xiaohongshu.com/api/sns/web/v1/zones",
+      "method": "GET",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://fe-static.xhscdn.com/formula-static/xhs-pc-web/public/resource/js/async/Login.d43c4772.js",
+      "method": "GET",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://edith.xiaohongshu.com/api/sns/web/racing_get",
+      "method": "POST",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://picasso-static.xiaohongshu.com/fe-platform/879b789b01030ed45ce198de8229cab980bc176f.png",
+      "method": "GET",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://fe-static.xhscdn.com/formula-static/xhs-pc-web/public/resource/js/async/3644.9e08058a.js",
+      "method": "GET",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://picasso-static.xiaohongshu.com/fe-platform/879b789b01030ed45ce198de8229cab980bc176f.png",
+      "method": "GET",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://edith.xiaohongshu.com/api/sns/web/v2/user/me",
+      "method": "GET",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://edith.xiaohongshu.com/api/sns/web/v2/user/me",
+      "method": "GET",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://edith.xiaohongshu.com/api/sns/web/v2/user/me",
+      "method": "GET",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:9222/json/version",
+      "method": "GET",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:54345/",
+      "method": "GET",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "chrome-extension://invalid/",
+      "method": "GET",
+      "failure": "net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "url": "chrome-extension://invalid/",
+      "method": "GET",
+      "failure": "net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "url": "chrome-extension://invalid/",
+      "method": "GET",
+      "failure": "net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "url": "chrome-extension://invalid/",
+      "method": "GET",
+      "failure": "net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "url": "chrome-extension://invalid/",
+      "method": "GET",
+      "failure": "net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "url": "chrome-extension://invalid/",
+      "method": "GET",
+      "failure": "net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "url": "chrome-extension://invalid/",
+      "method": "GET",
+      "failure": "net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "url": "chrome-extension://invalid/",
+      "method": "GET",
+      "failure": "net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "url": "https://www.xiaohongshu.com/website-login/error?redirectPath=https://www.xiaohongshu.com/search_result/?keyword=%E5%AE%A0%E7%89%A9%E7%83%98%E7%84%99&source=web_search_result_notes&type=51&uuid=ae2878f6-7478-44f2-80bd-c5b955dca10f&error_code=300012&error_msg=IP%E5%AD%98%E5%9C%A8%E9%A3%8E%E9%99%A9%EF%BC%8C%E8%AF%B7%E5%88%87%E6%8D%A2%E5%8F%AF%E9%9D%A0%E7%BD%91%E7%BB%9C%E7%8E%AF%E5%A2%83%E5%90%8E%E9%87%8D%E8%AF%95",
+      "method": "GET",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.xiaohongshu.com/website-login/error?redirectPath=https://www.xiaohongshu.com/search_result/?keyword=%E5%AE%A0%E7%89%A9%E7%83%98%E7%84%99&source=web_search_result_notes&type=51&uuid=ae2878f6-7478-44f2-80bd-c5b955dca10f&error_code=300012&error_msg=IP%E5%AD%98%E5%9C%A8%E9%A3%8E%E9%99%A9%EF%BC%8C%E8%AF%B7%E5%88%87%E6%8D%A2%E5%8F%AF%E9%9D%A0%E7%BD%91%E7%BB%9C%E7%8E%AF%E5%A2%83%E5%90%8E%E9%87%8D%E8%AF%95",
+      "method": "GET",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.xiaohongshu.com/website-login/error?redirectPath=https://www.xiaohongshu.com/search_result/?keyword=%E5%AE%A0%E7%89%A9%E7%83%98%E7%84%99&source=web_search_result_notes&type=51&uuid=ae2878f6-7478-44f2-80bd-c5b955dca10f&error_code=300012&error_msg=IP%E5%AD%98%E5%9C%A8%E9%A3%8E%E9%99%A9%EF%BC%8C%E8%AF%B7%E5%88%87%E6%8D%A2%E5%8F%AF%E9%9D%A0%E7%BD%91%E7%BB%9C%E7%8E%AF%E5%A2%83%E5%90%8E%E9%87%8D%E8%AF%95",
+      "method": "GET",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.xiaohongshu.com/website-login/error?redirectPath=https://www.xiaohongshu.com/search_result/?keyword=%E5%AE%A0%E7%89%A9%E7%83%98%E7%84%99&source=web_search_result_notes&type=51&uuid=3e608193-d2c6-4206-a3f0-ffb7180a08d8&error_code=300012&error_msg=IP%E5%AD%98%E5%9C%A8%E9%A3%8E%E9%99%A9%EF%BC%8C%E8%AF%B7%E5%88%87%E6%8D%A2%E5%8F%AF%E9%9D%A0%E7%BD%91%E7%BB%9C%E7%8E%AF%E5%A2%83%E5%90%8E%E9%87%8D%E8%AF%95",
+      "method": "GET",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.xiaohongshu.com/website-login/error?redirectPath=https://www.xiaohongshu.com/search_result/?keyword=%E5%AE%A0%E7%89%A9%E7%83%98%E7%84%99&source=web_search_result_notes&type=51&uuid=3e608193-d2c6-4206-a3f0-ffb7180a08d8&error_code=300012&error_msg=IP%E5%AD%98%E5%9C%A8%E9%A3%8E%E9%99%A9%EF%BC%8C%E8%AF%B7%E5%88%87%E6%8D%A2%E5%8F%AF%E9%9D%A0%E7%BD%91%E7%BB%9C%E7%8E%AF%E5%A2%83%E5%90%8E%E9%87%8D%E8%AF%95",
+      "method": "GET",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.xiaohongshu.com/website-login/error?redirectPath=https://www.xiaohongshu.com/search_result/?keyword=%E5%AE%A0%E7%89%A9%E7%83%98%E7%84%99&source=web_search_result_notes&type=51&uuid=38c38d02-64e3-404d-bcb8-c22ccd760eef&error_code=300012&error_msg=IP%E5%AD%98%E5%9C%A8%E9%A3%8E%E9%99%A9%EF%BC%8C%E8%AF%B7%E5%88%87%E6%8D%A2%E5%8F%AF%E9%9D%A0%E7%BD%91%E7%BB%9C%E7%8E%AF%E5%A2%83%E5%90%8E%E9%87%8D%E8%AF%95",
+      "method": "GET",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.xiaohongshu.com/website-login/error?redirectPath=https://www.xiaohongshu.com/search_result/?keyword=%E5%AE%A0%E7%89%A9%E7%83%98%E7%84%99&source=web_search_result_notes&type=51&uuid=38c38d02-64e3-404d-bcb8-c22ccd760eef&error_code=300012&error_msg=IP%E5%AD%98%E5%9C%A8%E9%A3%8E%E9%99%A9%EF%BC%8C%E8%AF%B7%E5%88%87%E6%8D%A2%E5%8F%AF%E9%9D%A0%E7%BD%91%E7%BB%9C%E7%8E%AF%E5%A2%83%E5%90%8E%E9%87%8D%E8%AF%95",
+      "method": "GET",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.xiaohongshu.com/website-login/error?redirectPath=https://www.xiaohongshu.com/search_result/?keyword=%E5%AE%A0%E7%89%A9%E7%83%98%E7%84%99&source=web_search_result_notes&type=51&uuid=3e608193-d2c6-4206-a3f0-ffb7180a08d8&error_code=300012&error_msg=IP%E5%AD%98%E5%9C%A8%E9%A3%8E%E9%99%A9%EF%BC%8C%E8%AF%B7%E5%88%87%E6%8D%A2%E5%8F%AF%E9%9D%A0%E7%BD%91%E7%BB%9C%E7%8E%AF%E5%A2%83%E5%90%8E%E9%87%8D%E8%AF%95",
+      "method": "GET",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://as.xiaohongshu.com/api/sec/v1/shield/webprofile",
+      "method": "POST",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:9222/json/version",
+      "method": "GET",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:54345/",
+      "method": "GET",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "chrome-extension://invalid/",
+      "method": "GET",
+      "failure": "net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "url": "chrome-extension://invalid/",
+      "method": "GET",
+      "failure": "net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "url": "chrome-extension://invalid/",
+      "method": "GET",
+      "failure": "net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "url": "chrome-extension://invalid/",
+      "method": "GET",
+      "failure": "net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "url": "chrome-extension://invalid/",
+      "method": "GET",
+      "failure": "net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "url": "chrome-extension://invalid/",
+      "method": "GET",
+      "failure": "net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "url": "chrome-extension://invalid/",
+      "method": "GET",
+      "failure": "net::ERR_BLOCKED_BY_CLIENT"
+    },
+    {
+      "url": "chrome-extension://invalid/",
+      "method": "GET",
+      "failure": "net::ERR_BLOCKED_BY_CLIENT"
+    }
+  ]
+}

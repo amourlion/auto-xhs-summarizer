@@ -1,0 +1,12 @@
+{
+  "name": "auto-xhs-summarizer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "probe:web": "node scripts/playwright_probe.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.59.1"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "topic": "宠物烘焙",
+  "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%AE%A0%E7%89%A9%E7%83%98%E7%84%99&source=web_search_result_notes",
+  "finalUrl": "https://www.xiaohongshu.com/search_result/?keyword=%E5%AE%A0%E7%89%A9%E7%83%98%E7%84%99&source=web_search_result_notes&type=51",
+  "title": "",
+  "cards": [],
+  "steps": [
+    {
+      "name": "open-home",
+      "ok": true,
+      "startedAt": "2026-04-05T15:19:48.599Z",
+      "finishedAt": "2026-04-05T15:19:51.740Z",
+      "value": {
+        "status": 200,
+        "url": "https://www.xiaohongshu.com/explore"
+      }
+    },
+    {
+      "name": "open-search",
+      "ok": true,
+      "startedAt": "2026-04-05T15:19:54.743Z",
+      "finishedAt": "2026-04-05T15:19:57.655Z",
+      "value": {
+        "status": null,
+        "url": "http://www.xiaohongshu.com/search_result/?keyword=%E5%AE%A0%E7%89%A9%E7%83%98%E7%84%99&source=web_search_result_notes"
+      }
+    },
+    {
+      "name": "collect-cards",
+      "ok": true,
+      "startedAt": "2026-04-05T15:20:02.655Z",
+      "finishedAt": "2026-04-05T15:20:02.847Z",
+      "value": []
+    }
+  ]
+}

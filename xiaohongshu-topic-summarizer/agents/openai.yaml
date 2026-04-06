@@ -1,0 +1,4 @@
+interface:
+  display_name: "XHS Topic Summarizer"
+  short_description: "通过本机 rednote App 浏览指定数量帖子，以截图为主证据并用多模态能力输出结构化总结"
+  default_prompt: "Use $xiaohongshu-topic-summarizer to drive the local rednote macOS app in agent mode. Start with a fresh run unless the user explicitly asks to reuse prior artifacts. Deep link into search results, capture a fresh page screenshot, inspect that screenshot directly to choose click points, capture fresh detail screenshots, and produce a concise summary report from those screenshots using native multimodal reasoning. The run is only complete if it creates a fresh run-scoped evidence bundle under artifacts/runs and returns that fresh manifest path. Do not rely on old reports or OCR as the primary extraction path."

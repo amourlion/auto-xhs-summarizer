@@ -1,0 +1,792 @@
+== rednote app probe ==
+Mon Apr  6 11:38:41 CST 2026
+
+app_found=true
+app_path=/Applications/rednote.app
+bundle_id=File Doesn't Exist, Will Create: "/Applications/rednote.app/Wrapper/discover.app/Info.plist"
+version=File Doesn't Exist, Will Create: "/Applications/rednote.app/Wrapper/discover.app/Info.plist"
+platform=LSRequiresIPhoneOS
+
+== accessibility ==
+true
+
+== url schemes ==
+Array {
+    Dict {
+        CFBundleTypeRole = Editor
+        CFBundleURLName = com.xingin.xhsopen
+        CFBundleURLSchemes = Array {
+            xhsopen
+        }
+    }
+    Dict {
+        CFBundleTypeRole = Editor
+        CFBundleURLSchemes = Array {
+            wxd8a2750ce9d46980
+            wb608714079
+            tencent100507190
+            sinaweibosso.608714079
+            tencent100507190.content
+            QQ05FD9E36
+            xhsdiscover.baidu.com
+        }
+    }
+    Dict {
+        CFBundleTypeRole = Editor
+        CFBundleURLName = com.xingin.discover
+        CFBundleURLSchemes = Array {
+            xhsdiscover
+        }
+    }
+    Dict {
+        CFBundleTypeRole = Editor
+        CFBundleURLName = 小红书
+        CFBundleURLSchemes = Array {
+            fb1413943445592925
+        }
+    }
+    Dict {
+        CFBundleTypeRole = Editor
+        CFBundleURLName = qqvideo
+        CFBundleURLSchemes = Array {
+            qnpr8hbhw393f9
+        }
+    }
+    Dict {
+        CFBundleTypeRole = Editor
+        CFBundleURLSchemes = Array {
+            alipaydiscover
+        }
+    }
+    Dict {
+        CFBundleTypeRole = Editor
+        CFBundleURLSchemes = Array {
+            wwauth2a4a6c713327df27000118
+        }
+    }
+    Dict {
+        CFBundleTypeRole = Editor
+        CFBundleURLSchemes = Array {
+            tbopen30556406
+        }
+    }
+    Dict {
+        CFBundleTypeRole = Editor
+        CFBundleURLName = cyberidentity
+        CFBundleURLSchemes = Array {
+            cyberidentityxhsdiscover
+        }
+    }
+    Dict {
+        CFBundleURLSchemes = Array {
+            com.googleusercontent.apps.722380891502-3hlad5jmpbo1lsrjv432botpn3tqbsor
+        }
+    }
+}
+
+== app intents ==
+"},"typeSpecificMetadata":[],"visibilityMetadata":{"assistantOnly":false,"isDiscoverable":true}},"ControlSearchIntent":{"assistantDefinedSchemaTraits":[],"assistantDefinedSchemas":[],"authenticationPolicy":0,"availabilityAnnotations":{"LNPlatformNameIOS":{"introducedVersion":"18"},"LNPlatformNameWildcard":{"introducedVersion":"*"}},"effectiveBundleIdentifiers":[],"fullyQualifiedTypeName":"discover.ControlSearchIntent","identifier":"ControlSearchIntent","isAuthPolExplicit":false,"isDiscoverable":true,"mangledTypeName":"","mangledTypeNameByBundleIdentifier":{},"mangledTypeNameByBundleIdentifierV2":{},"mangledTypeNameV2":"8discover19ControlSearchIntentV","openAppWhenRun":true,"outputFlags":0,"parameters":[],"presentationStyle":0,"requiredCapabilities":[],"supportedModes":2,"systemProtocolMetadata":[],"systemProtocolMetadataV2":[],"systemProtocols":[],"title":{"alternatives":[],"key":"
+"},"typeSpecificMetadata":[],"visibilityMetadata":{"assistantOnly":false,"isDiscoverable":true}},"SearchAssetsIntent":{"assistantDefinedSchemaTraits":[],"assistantDefinedSchemas":[{"domain":"photos","name":"SearchMediaIntent","version":"1.0.0"}],"authenticationPolicy":0,"availabilityAnnotations":{"LNPlatformNameIOS":{"introducedVersion":"18.2"},"LNPlatformNameWildcard":{"introducedVersion":"*"}},"effectiveBundleIdentifiers":[],"fullyQualifiedTypeName":"discover.SearchAssetsIntent","identifier":"SearchAssetsIntent","isAuthPolExplicit":false,"isDiscoverable":true,"mangledTypeName":"","mangledTypeNameByBundleIdentifier":{},"mangledTypeNameByBundleIdentifierV2":{},"mangledTypeNameV2":"8discover18SearchAssetsIntentV","openAppWhenRun":true,"outputFlags":0,"parameters":[{"capabilities":0,"dynamicOptionsSupport":0,"inputConnectionBehavior":0,"isInput":false,"isOptional":false,"name":"criteria","resolvableInputTypes":[],"typeSpecificMetadata":[],"valueType":{"searchCriteria":{"wrapper":{"typeIdentifier":0}}}}],"presentationStyle":0,"requiredCapabilities":[],"supportedModes":2,"systemProtocolMetadata":["com.apple.link.systemProtocol.AssistantIntent",{"empty":{}},"com.apple.link.systemProtocol.ShowInAppStringSearchResults",{"empty":{}}],"systemProtocolMetadataV2":["com.apple.link.systemProtocol.AssistantIntent",{"empty":{}},"com.apple.link.systemProtocol.ShowInAppStringSearchResults",{"showInAppStringSearchResults":{"searchScopes":["general"]}}],"systemProtocols":["com.apple.link.systemProtocol.AssistantIntent","com.apple.link.systemProtocol.ShowInAppStringSearchResults"],"typeSpecificMetadata":[],"visibilityMetadata":{"assistantOnly":false,"isDiscoverable":true}},"SearchIntent":{"assistantDefinedSchemaTraits":[],"assistantDefinedSchemas":[],"authenticationPolicy":0,"availabilityAnnotations":{"LNPlatformNameIOS":{"introducedVersion":"17.2"},"LNPlatformNameWildcard":{"introducedVersion":"*"}},"descriptionMetadata":{"descriptionText":{"alternatives":[],"key":"
+"},"searchKeywords":[]},"effectiveBundleIdentifiers":[],"fullyQualifiedTypeName":"discover.SearchIntent","identifier":"SearchIntent","isAuthPolExplicit":false,"isDiscoverable":true,"mangledTypeName":"","mangledTypeNameByBundleIdentifier":{},"mangledTypeNameByBundleIdentifierV2":{},"mangledTypeNameV2":"8discover12SearchIntentV","openAppWhenRun":true,"outputFlags":0,"parameters":[{"capabilities":0,"dynamicOptionsSupport":2,"inputConnectionBehavior":0,"isInput":false,"isOptional":true,"name":"keyword","resolvableInputTypes":[],"title":{"alternatives":[],"key":"
+"},"typeSpecificMetadata":[],"valueType":{"entity":{"wrapper":{"typeName":"SearchKeywordEntity"}}}}],"presentationStyle":0,"requiredCapabilities":[],"supportedModes":2,"systemProtocolMetadata":[],"systemProtocolMetadataV2":[],"systemProtocols":[],"title":{"alternatives":[],"key":"
+"},"typeSpecificMetadata":[],"visibilityMetadata":{"assistantOnly":false,"isDiscoverable":true}},"UpdateAssetIntent":{"assistantDefinedSchemaTraits":[{"entityUpdating":{"entityIdentifier":"AssetEntity"}}],"assistantDefinedSchemas":[{"domain":"photos","name":"UpdateMediaAssetIntent","version":"1.0.0"}],"authenticationPolicy":0,"availabilityAnnotations":{"LNPlatformNameIOS":{"introducedVersion":"18.2"},"LNPlatformNameWildcard":{"introducedVersion":"*"}},"effectiveBundleIdentifiers":[],"fullyQualifiedTypeName":"discover.UpdateAssetIntent","identifier":"UpdateAssetIntent","isAuthPolExplicit":false,"isDiscoverable":true,"mangledTypeName":"","mangledTypeNameByBundleIdentifier":{},"mangledTypeNameByBundleIdentifierV2":{},"mangledTypeNameV2":"8discover17UpdateAssetIntentV","openAppWhenRun":false,"outputFlags":0,"parameters":[{"capabilities":0,"dynamicOptionsSupport":0,"inputConnectionBehavior":0,"isInput":false,"isOptional":true,"name":"isHidden","resolvableInputTypes":[{"kindValue":0,"valueType":{"primitive":{"wrapper":{"typeIdentifier":1}}}}],"typeSpecificMetadata":[],"valueType":{"primitive":{"wrapper":{"typeIdentifier":1}}}},{"capabilities":0,"dynamicOptionsSupport":0,"inputConnectionBehavior":0,"isInput":false,"isOptional":true,"name":"name","resolvableInputTypes":[{"kindValue":0,"valueType":{"primitive":{"wrapper":{"typeIdentifier":0}}}},{"kindValue":0,"valueType":{"array":{"wrapper":{"capabilities":3,"memberValueType":{"primitive":{"wrapper":{"typeIdentifier":2}}}}}}},{"kindValue":0,"valueType":{"primitive":{"wrapper":{"typeIdentifier":2}}}}],"typeSpecificMetadata":[],"valueType":{"primitive":{"wrapper":{"typeIdentifier":0}}}},{"capabilities":0,"dynamicOptionsSupport":0,"inputConnectionBehavior":0,"isInput":false,"isOptional":true,"name":"isFavorite","resolvableInputTypes":[{"kindValue":0,"valueType":{"primitive":{"wrapper":{"typeIdentifier":1}}}}],"typeSpecificMetadata":[],"valueType":{"primitive":{"wrapper":{"typeIdentifier":1}}}},{"capabilities":0,"dynamicOptionsSupport":1,"inputConnectionBehavior":0,"isInput":false,"isOptional":false,"name":"target","resolvableInputTypes":[],"typeSpecificMetadata":[],"valueType":{"array":{"wrapper":{"capabilities":3,"memberValueType":{"entity":{"wrapper":{"typeName":"AssetEntity"}}}}}}}],"presentationStyle":0,"requiredCapabilities":[],"supportedModes":1,"systemProtocolMetadata":["com.apple.link.systemProtocol.AssistantIntent",{"empty":{}}],"systemProtocolMetadataV2":["com.apple.link.systemProtocol.AssistantIntent",{"empty":{}}],"systemProtocols":["com.apple.link.systemProtocol.AssistantIntent"],"typeSpecificMetadata":[],"visibilityMetadata":{"assistantOnly":false,"isDiscoverable":true}}},"assistantEntities":[],"assistantIntentNegativePhrases":[],"assistantIntents":[],"autoShortcutProviderMangledName":"8discover20XHSShortcutsProviderV","autoShortcuts":[{"actionIdentifier":"SearchIntent","availabilityAnnotations":{"LNPlatformNameIOS":{"introducedVersion":"17"},"LNPlatformNameWildcard":{"introducedVersion":"*"}},"phraseTemplates":[{"alternatives":[],"key":"
+@"},"systemImageName":"bubble.left.and.text.bubble.right"}],"entities":{"AssetEntity":{"assistantDefinedSchemas":[{"domain":"photos","name":"PhotoEntity","version":"1.0.0"}],"availabilityAnnotations":{"LNPlatformNameIOS":{"introducedVersion":"18.2"},"LNPlatformNameWildcard":{"introducedVersion":"*"}},"defaultQueryIdentifier":"discover.AssetEntity.AssetQuery","displayTypeName":{"alternatives":[],"key":"Photo Asset"},"effectiveBundleIdentifiers":[],"fullyQualifiedTypeName":"discover.AssetEntity","mangledTypeName":"8discover11AssetEntityV","mangledTypeNameByBundleIdentifier":{},"numericFormatTypeName":{"alternatives":[],"key":"Photo Asset"},"properties":[{"capabilities":0,"identifier":"title","isOptional":true,"title":{"alternatives":[],"key":"Title"},"valueType":{"primitive":{"wrapper":{"typeIdentifier":0}}}},{"capabilities":0,"identifier":"isFavorite","isOptional":false,"valueType":{"primitive":{"wrapper":{"typeIdentifier":1}}}},{"capabilities":0,"identifier":"assetType","isOptional":true,"valueType":{"linkEnumeration":{"wrapper":{"identifier":"AssetType"}}}},{"capabilities":0,"identifier":"location","isOptional":true,"valueType":{"primitive":{"wrapper":{"typeIdentifier":10}}}},{"capabilities":0,"identifier":"creationDate","isOptional":true,"valueType":{"primitive":{"wrapper":{"typeIdentifier":8}}}},{"capabilities":0,"identifier":"hasSuggestedEdits","isOptional":false,"valueType":{"primitive":{"wrapper":{"typeIdentifier":1}}}},{"capabilities":0,"identifier":"isHidden","isOptional":false,"valueType":{"primitive":{"wrapper":{"typeIdentifier":1}}}}],"requiredCapabilities":[],"systemProtocolMetadata":["com.apple.appintents.entity.AssistantEntity",{"empty":{}},"com.apple.appintents.entity.Indexed",{"empty":{}}],"systemProtocolMetadataV2":["com.apple.appintents.entity.AssistantEntity",{"empty":{}},"com.apple.appintents.entity.Indexed",{"empty":{}}],"transferableContentTypes":{"exportableTypes":[{"contentType":"public.png"}],"importableTypes":[]},"transient":false,"typeName":"AssetEntity","visibilityMetadata":{"assistantOnly":false,"isDiscoverable":true}},"SearchKeywordEntity":{"assistantDefinedSchemas":[],"availabilityAnnotations":{"LNPlatformNameIOS":{"introducedVersion":"17"},"LNPlatformNameWildcard":{"introducedVersion":"*"}},"defaultQueryIdentifier":"discover.SearchKeywordQuery","displayTypeName":{"alternatives":[],"key":"
+"},"effectiveBundleIdentifiers":[],"fullyQualifiedTypeName":"discover.SearchKeywordEntity","mangledTypeName":"8discover19SearchKeywordEntityV","mangledTypeNameByBundleIdentifier":{},"numericFormatTypeName":{"alternatives":[],"key":"
+"},"properties":[],"requiredCapabilities":[],"systemProtocolMetadata":[],"systemProtocolMetadataV2":[],"transient":false,"typeName":"SearchKeywordEntity","visibilityMetadata":{"assistantOnly":false,"isDiscoverable":true}}},"enums":[{"assistantDefinedSchemas":[{"domain":"photos","name":"PhotoAssetType","version":"1.0.0"}],"availabilityAnnotations":{"LNPlatformNameIOS":{"introducedVersion":"18.2"},"LNPlatformNameWildcard":{"introducedVersion":"*"}},"cases":[{"displayRepresentation":{"title":{"alternatives":[],"key":"Photo"}},"identifier":"photo"},{"displayRepresentation":{"title":{"alternatives":[],"key":"Video"}},"identifier":"video"}],"displayTypeName":{"alternatives":[],"key":"AssetType"},"effectiveBundleIdentifiers":[],"fullyQualifiedTypeName":"discover.AssetType","identifier":"AssetType","isSystem":false,"mangledTypeName":"8discover9AssetTypeO","mangledTypeNameByBundleIdentifier":{},"visibilityMetadata":{"assistantOnly":false,"isDiscoverable":true}}],"generator":{"name":"xcode-tools","version":"17A324"},"negativePhrases":[],"queries":{"AssetQuery":{"availabilityAnnotations":{"LNPlatformNameWildcard":{"introducedVersion":"*"}},"capabilities":2,"defaultQueryForEntity":true,"effectiveBundleIdentifiers":[],"entityType":"AssetEntity","fullyQualifiedIdentifier":"discover.AssetEntity.AssetQuery","identifier":"AssetQuery","mangledTypeName":"8discover11AssetEntityV0B5QueryV","mangledTypeNameByBundleIdentifier":{},"parameters":[],"queryType":"AssetQuery","resultValueType":{"entity":{"wrapper":{"typeName":"AssetEntity"}}},"sortingOptions":[],"visibilityMetadata":{"assistantOnly":false,"isDiscoverable":true}},"SearchKeywordQuery":{"availabilityAnnotations":{"LNPlatformNameIOS":{"introducedVersion":"17"},"LNPlatformNameWildcard":{"introducedVersion":"*"}},"capabilities":6,"defaultQueryForEntity":true,"effectiveBundleIdentifiers":[],"entityType":"SearchKeywordEntity","fullyQualifiedIdentifier":"discover.SearchKeywordQuery","identifier":"SearchKeywordQuery","mangledTypeName":"8discover18SearchKeywordQueryV","mangledTypeNameByBundleIdentifier":{},"parameters":[],"queryType":"SearchKeywordQuery","resultValueType":{"entity":{"wrapper":{"typeName":"SearchKeywordEntity"}}},"sortingOptions":[],"visibilityMetadata":{"assistantOnly":false,"isDiscoverable":true}}},"shortcutTileColor":14,"version":1}
+
+== deep link symbols ==
+SS7keyword_ShySSG3sett
+SS7keyword_t
+_keywords
+_keyword
+searchBar
+$__lazy_storage_$_searchBar
+keyword
+searchResultNotes
+$__lazy_storage_$_keywords
+keyword
+note_id
+$__lazy_storage_$_searchBar
+$__lazy_storage_$_searchBar
+keyword
+$__lazy_storage_$_searchBar
+filter_note_id
+filter_note_id
+keywords
+keyword
+$__lazy_storage_$_searchBar
+$__lazy_storage_$_searchBar
+$__lazy_storage_$_searchBar
+$__lazy_storage_$_searchBarBox
+$__lazy_storage_$_searchBar
+keyword
+$__lazy_storage_$_searchBar
+$__lazy_storage_$_searchTextField
+$__lazy_storage_$_searchBar
+searchBarSearchButtonClicked
+searchBarSearchSendTrackEvent
+searchBarSearchAction
+$__lazy_storage_$_searchBarBackView
+$__lazy_storage_$_searchBar
+$__lazy_storage_$_searchBar
+$__lazy_storage_$_searchBar
+$__lazy_storage_$_searchBar
+keyword
+$__lazy_storage_$_searchBar
+searchBarDelegate
+keyword
+searchBarHeight
+$__lazy_storage_$_searchBar
+deeplinkURL
+$__lazy_storage_$_searchBar
+$__lazy_storage_$_searchBar
+searchBar
+$__lazy_storage_$_searchBar
+searchBar
+searchBarClickedBlock
+$__lazy_storage_$_searchBar
+$__lazy_storage_$_searchBar
+$__lazy_storage_$_searchBar
+searchBar
+searchBarClickedBlock
+$__lazy_storage_$_searchBar
+$__lazy_storage_$_searchBar
+note_id
+keyword
+$__lazy_storage_$_searchBar
+keyword
+$__lazy_storage_$_searchBar
+keyword
+keyword
+$__lazy_storage_$_searchBar
+keyword
+$__lazy_storage_$_searchBar
+$__lazy_storage_$_searchBar
+$__lazy_storage_$_searchBar
+keyword
+searchBar
+keyword
+$__lazy_storage_$_searchBar
+note_id
+keyword
+searchBarModel
+keyword
+note_id
+keywords
+keywords
+note_id
+searchBar
+$__lazy_storage_$_searchBar
+keyword
+$__lazy_storage_$_searchBarBackView
+$__lazy_storage_$_searchBar
+keyword
+keyword
+_searchBar
+_searchBar
+_searchBar
+keyword
+keyword
+$__lazy_storage_$_searchTextField
+keywords
+keywords_search_res
+keywords_search_duration
+keywords_search_error_msg
+$__lazy_storage_$_searchBar
+$__lazy_storage_$_searchBar
+$__lazy_storage_$_searchBar
+_searchBar
+keyword
+keyword
+searchBarInitialHeight
+searchBarMaxLines
+$__lazy_storage_$_searchBarBackButtonInsideBackground
+$__lazy_storage_$_searchBarAIModeEnable
+$__lazy_storage_$_searchBarHeight
+keyword
+keyword
+keyword
+keyword
+note_id_field
+note_id_field
+note_id_field
+searchBarV2
+searchBarHeightChanged
+searchBarSearch
+searchBarBack
+_searchBarWithGuide
+$__lazy_storage_$_searchBarContainer
+$__lazy_storage_$_searchBar
+keyword
+keyword
+searchBarTranstionView
+keyword
+keyword
+keyword
+keywords
+_searchBarController
+searchBarHeight
+keyword
+searchBar
+keyword
+searchBarBgImage
+searchBarV2
+searchBarV2
+keyword
+keyword
+searchBarView
+searchBarTileLb
+searchBarImv
+searchBarBgColor
+searchBarBgColorDark
+keywordToEffectId
+keywords
+keywordGroups
+keyword
+keyword
+keyword
+keyword
+$__lazy_storage_$_searchBar
+$__lazy_storage_$_searchBar
+searchBarTranstionView
+searchBar
+searchBarController
+keyword
+searchBarController
+searchBarController
+keyword
+keywords
+$__lazy_storage_$_searchBarContainerHeight
+searchBarTabColor
+$__lazy_storage_$_searchBarContainer
+note_id_field
+note_id_field
+note_id_field
+keyword
+keywordsMap
+keyword
+keywordId
+keywordInfo
+$__lazy_storage_$_keywordTextField
+$__lazy_storage_$_keywordTextFieldContainer
+$__lazy_storage_$_searchBar
+keywordId
+$__lazy_storage_$_keywordImageProgressHUD
+$__lazy_storage_$_keywordsView
+keywordImageView
+keywordImageContainer
+keywordCountLabel
+keywordId
+keywordLabel
+keywords
+$__lazy_storage_$_keywordTextLabel
+keywords
+keywords
+keywordList
+keywordId
+Some 'click'chargeskeywordit willcity of(this);Andrew unique checkedor more300px; return;rsion="pluginswithin herselfStationFederalventurepublishsent totensionactresscome tofingersDuke ofpeople,exploitwhat isharmonya major":"httpin his menu">
+  keywordsfriendlybrotherscombinedoriginalcomposedexpectedadequatepakistanfollow" valuable</label>relativebringingincreasegovernorplugins/List of Header">" name=" (&quot;graduate</head>
+<&nbsp;&nbsp;&nbsp;"><a href="http://style="float:left;concerned with the=http%3A%2F%2Fwww.in popular culturetype="text/css" />it is possible to Harvard Universitytylesheet" href="/the main characterOxford University  name="keywords" cstyle="text-align:the United Kingdomfederal government<div style="margin depending on the description of the<div class="header.min.js"></script>destruction of theslightly differentin accordance withtelecommunicationsindicates that theshortly thereafterespecially in the European countriesHowever, there aresrc="http://staticsuggested that the" src="http://www.a large number of Telecommunications" rel="nofollow" tHoly Roman Emperoralmost exclusively" border="0" alt="Secretary of Stateculminating in theCIA World Factbookthe most importantanniversary of thestyle="background-<li><em><a href="/the Atlantic Oceanstrictly speaking,shortly before thedifferent types ofthe Ottoman Empire><img src="http://An Introduction toconsequence of thedeparture from theConfederate Statesindigenous peoplesProceedings of theinformation on thetheories have beeninvolvement in thedivided into threeadjacent countriesis responsible fordissolution of thecollaboration withwidely regarded ashis contemporariesfounding member ofDominican Republicgenerally acceptedthe possibility ofare also availableunder constructionrestoration of thethe general publicis almost entirelypasses through thehas been suggestedcomputer and videoGermanic languages according to the different from theshortly afterwardshref="https://www.recent developmentBoard of Directors<div class="search| <a href="http://In particular, theMultiple footnotesor other substancethousands of yearstranslation of the</div>
+keywords" content="w3.org/1999/xhtml"><a target="_blank" text/html; charset=" target="_blank"><table cellpadding="autocomplete="off" text-align: center;to last version by background-color: #" href="http://www./div></div><div id=<a href="#" class=""><img src="http://cript" src="http://
+_keywords
+com.xingin.discover.shortscut.keywordStore.queue
+xhsdiscover://search/result?source=app_intent_infra&keyword=
+after 'super' keyword
+Inputkeywordstosearchgroups
+enterkeywordstosearchchathistory
+capa_save_media_rednote_id_watermark
+XYREnterkeywordsto
+userProfile_personalProfileImageTextKeywords_keywordInput
+userProfile_personalProfileKeywords_keywordCount
+not_find_try_another_keyword
+searchResultNotesTabScrollScene
+$__lazy_storage_$_searchBar
+note_id
+searchResultNotes
+$__lazy_storage_$_keywords
+common_param.note_id
+filter_note_id
+$__lazy_storage_$_searchBarBox
+searchBarBox
+bad keyword
+keyword truncated
+keyword "@1": bad character '0x@2'
+iCCP: invalid keyword
+sPLT: invalid keyword
+tEXt: invalid keyword
+zTXt: invalid keyword
+iTXt: invalid keyword
+pCAL: invalid keyword
+note_id_valid_fail
+$__lazy_storage_$_searchTextField
+searchBarSearchButtonClicked
+searchBarSearchSendTrackEvent
+searchBarSearchAction
+$__lazy_storage_$_searchBarBackView
+searchBarBackView
+/api/sns/red/live/app/comment/v1/hit_keywords
+matched_keywords
+searchBarDelegate
+T@"<_TtP17XYModuleInterface21LiveSearchBarDelegate_>",N,W,VsearchBarDelegate
+searchBarHeight
+searchBar
+deeplinkURL
+Line %d: unknown keyword '%s'
+"keywords": ["
+sticky_note_id
+searchBarClickedBlock
+T@"XYSearchBar",N,&,VsearchBar
+searchChatRecords(keyword:)
+MSGTSearchMoreRecordsViewController init - keyword: 
+MSGTSearchMoreRecordsViewController performNewSearch - keyword: 
+xhsdiscover://search/result?target_search=users&keyword=
+createClientSearchObservable(keyword:)
+createServerSearchObservable(keyword:)
+searchMore(keyword:id:num:)
+searchAll(keyword:limit:)
+T@"XYSearchBar",N,R,VsearchBar
+searchBarSearchButtonClicked(_:)
+qqq searchBarTextDidEndEditing
+filter_keywords_dual_column
+filter_keywords_note_detail
+unexposed_note_ids
+note_id =
+note_id =
+note_id =
+note_id =
+&popupstyle=1&channel_type=%@&note_feed_type=%@&from_note_id=%@&page_instance_id=%@&video_feed_type=%@
+searchBarModel
+T@"XYPHNoteSearchBarModel",N,&,VsearchBarModel
+keywords
+last_consumed_note_ids
+xhsdiscover://collection_pay_unlock?note_id=
+&popupstyle=1&channel_type=%@&note_feed_type=%@&from_note_id=%@&content_source=%@&collection_jump_opt=1&page_instance_id=%@&entry=%@&portfolio_page_source=%@&video_feed_type=%@
+&from_note_id=%@
+xhsdiscover://search/result?keyword=
+, source_note_id: 
+T@"XYSearchBar",N,W,VsearchBar
+?xhs_g_s=0022&page_source=note_view.click_pic_hashtag&note_id=
+last_read_note_id
+expo_unread_begin_note_id
+expo_unread_end_note_id
+unread_begin_note_id
+unread_end_note_id
+user_post_note_id
+page_source=videofeed&note_id=
+&popupstyle=1&channel_type=%@&note_feed_type=%@&from_note_id=%@&content_source=%@&collection_jump_opt=1&page_instance_id=%@&video_feed_type=%@
+video_duplicate_note_id
+&popupstyle=1&channel_type=%@&note_feed_type=%@&from_note_id=%@&page_instance_id=%@
+client_downgrade_note_ids
+red_point_note_ids
+recent_visited_note_ids
+profile_keyword_link
+profile_keyword_senior_opt
+mention_sku_note_id
+xhsdiscover://document/preview?source=download&note_id=&doc_id=
+_searchBar
+un_read_begin_note_id
+un_read_end_note_id
+keywords_search_res
+keywords_search_duration
+keywords_search_error_msg
+searchTopics(v2) failed, keyword=
+include_note_ids
+technical_keywords
+user_halflayer_profile_keywords
+xhsdiscover://rn/social-chat/keyword-guide-modal?guide_type=
+searchBarInitialHeight
+searchBarMaxLines
+$__lazy_storage_$_searchBarBackButtonInsideBackground
+$__lazy_storage_$_searchBarAIModeEnable
+$__lazy_storage_$_searchBarHeight
+result_from_default_keyword
+searchBarBgDarkHex
+searchBarAIModeI18NSwitchKey
+note_id_field
+keyword
+T@"_TtC11XYSearchBar13XYSearchBarV2",N,R,VsearchBarV2
+fetchRecommendDQA(imageGuideWords:keyword:)
+_searchBarWithGuide
+$__lazy_storage_$_searchBarContainer
+searchBarContainer
+_fetchSearchImageResult(fileId:searchId:requestId:source:anchorId:cursor:freeBox:noteId:noteFrom:sort:keyword:firstMessageId:firstConversationId:traceDetail:isDrawPageUserInput:activeGuideItemId:videoExtraInfos:completion:)
+xhsdiscover://image_search/result?keyword=%E8%BF%99%E4%BB%B6%E5%86%B2%E9%94%8B%E8%A1%A3%EF%BC%8C%E5%86%AC%E5%A4%A9%E6%80%8E%E4%B9%88%E6%90%AD%E9%85%8D%E5%A5%BD%E7%9C%8B%E4%B8%8D%E8%87%83%E8%82%BF%EF%BC%9F&file_id=active_search%2Fnoxd_N0-gdvkwbHsJKkNA5Hu8txOVCCHwfjt_n52DWD8kbo&search_image_from=spring_guide&scene_id=dora_123&image_url=https%3A%2F%2Ffe-platform.xhscdn.com%2Fplatform%2F104101l031ralnemmno06d545d8r00000000000f2vh884&source=album&scene_keyword=%E6%96%B0%E5%B9%B4%E7%A9%BF%E6%90%AD%E6%8C%87%E5%8D%97
+xhsdiscover://image_search/result?keyword=%E8%BF%99%E6%AC%BE%E5%B7%A5%E8%A3%85%E9%A3%8E%E6%89%8B%E6%8F%90%E8%A2%8B%EF%BC%8C%E6%80%8E%E4%B9%88%E6%90%AD%E5%A5%BD%E7%9C%8B%EF%BC%9F&file_id=active_search%2FLrVcKWrhRrET6JuNBWoltTXP1oagceECf1SABO8ICiPOBvg&search_image_from=spring_guide&scene_id=dora_123&image_url=https%3A%2F%2Ffe-platform.xhscdn.com%2Fplatform%2F104101l031rall5ah7o06d545d8r00000000000b92kl7o&source=album&scene_keyword=%E6%96%B0%E5%B9%B4%E7%A9%BF%E6%90%AD%E6%8C%87%E5%8D%97
+xhsdiscover://image_search/result?keyword=%E8%BF%99%E5%8F%8C%E7%A9%BA%E5%86%9B%E4%B8%80%E5%8F%B7%E8%BF%90%E5%8A%A8%E9%9E%8B%EF%BC%8C%E5%8F%AF%E4%BB%A5%E6%80%8E%E4%B9%88%E6%90%AD%E8%A1%A3%E6%9C%8D%EF%BC%9F&file_id=active_search%2FQvfZRnMDFibfj_WXruTF6ShWZq9tE1-7NSdoKelcfo8SV2o&search_image_from=spring_guide&scene_id=dora_123&image_url=https%3A%2F%2Ffe-platform.xhscdn.com%2Fplatform%2F104101l031rall55hga06d545d8r000000000008ms7890&source=album&scene_keyword=%E6%96%B0%E5%B9%B4%E7%A9%BF%E6%90%AD%E6%8C%87%E5%8D%97
+xhsdiscover://image_search/result?keyword=%E8%BF%99%E4%BB%B6%E4%B8%AD%E5%BC%8F%E7%9B%98%E6%89%A3%E5%A4%96%E5%A5%97%E6%80%8E%E4%B9%88%E6%90%AD%E9%85%8D%EF%BC%8C%E6%AF%94%E8%BE%83%E9%80%82%E5%90%88%E6%98%A5%E8%8A%82%EF%BC%9F&file_id=active_search%2FycqRGkd8u2JM0ybhRDXBpBpgSGy_SZ6iUsQrlUj2-4wjsto&search_image_from=spring_guide&scene_id=dora_123&image_url=https%3A%2F%2Ffe-platform.xhscdn.com%2Fplatform%2F104101l031rall4vgno06d545d8r00000000000bhoocbs&source=album&scene_keyword=%E6%96%B0%E5%B9%B4%E7%A9%BF%E6%90%AD%E6%8C%87%E5%8D%97
+xhsdiscover://image_search/result?keyword=%E8%BF%99%E6%AC%BE%E7%BA%A2%E8%89%B2%E6%AF%9B%E8%A1%A3%EF%BC%8C%E6%80%8E%E4%B9%88%E6%90%AD%E9%85%8D%E5%A5%BD%E7%9C%8B%EF%BC%9F&file_id=active_search%2F5RgVrKr8FZQcL3yJjFY6G7RypBdn0Qi-4r6VPdpylhUjID0&search_image_from=spring_guide&scene_id=dora_123&image_url=https%3A%2F%2Ffe-platform.xhscdn.com%2Fplatform%2F104101l031ralku4qga06d545d8r00000000000biu7a1q&source=album&scene_keyword=%E6%96%B0%E5%B9%B4%E7%A9%BF%E6%90%AD%E6%8C%87%E5%8D%97
+searchBarV2
+searchBarText
+searchBarTranstionView
+T@"XYSearchBarTransitionContextView",N,&,VsearchBarTranstionView
+search_result_images_detail_page&keyword=
+image_search_note_id
+reference_note_ids
+dqa_session_keywords
+xhsdiscover://search/result?keyword=%E5%B9%B4%E5%BA%A6%E8%AF%97%E7%AF%87&from=search&scene=search_ask&creativity=answer_poem
+ios_search_block_keyword_for_examine_config
+_searchBarController
+Td,N,R,VsearchBarHeight
+T@"_TtC11XYSearchKit27SearchInNoteCustomSearchBar",N,R,VsearchBar
+searchBarBgImage
+T@"UIImage",N,&,VsearchBarBgImage
+recommend_keywords
+searchBarView
+searchBarTileLb
+searchBarImv
+search&keyword=%@&searchId=%@&queryTargetType=%@
+video_tab_search&keyword=%@&searchId=%@&queryTargetType=%@
+searchBarBgColor
+searchBarBgColorDark
+searchBarBgHex
+ No effect found for keyword: 
+ Showing effect for keyword: 
+keywordToEffectId
+keywordGroups
+ keyword result: 
+[SPARK_BIZ-SEARCH_CONTEXT] extracted keyword: 
+T@"UIView",N,&,VsearchBarTranstionView
+searchBarController
+T@"_TtC12XYShopDetail28ShopGoodsSearchBarController",N,W,VsearchBarController
+T@"_TtC12XYShopDetail28ShopGoodsSearchBarController",N,R,VsearchBarController
+$__lazy_storage_$_searchBarContainerHeight
+searchBarTabColor
+T@"_TtC10XYShopping17SearchBarTabColor",N,&,VsearchBarTabColor
+ invokeAction failed: missing note_id in note_data
+[SPARK_BIZ-COMMENT] onCommentDeleted failed: missing note_id
+[SPARK_BIZ-COMMENT] onCommentChanged failed: missing note_id
+ onTriggerAction failed: missing note_id
+[SPARK_BIZ-OPEN_COMMENT] invokeAction failed: missing or empty note_id
+inspiration_top_note_ids
+desc_keywords_info
+desc_keywords_switch
+desc_keywords
+keyword_id
+keywordsMap
+$__lazy_storage_$_keywordTextField
+$__lazy_storage_$_keywordTextFieldContainer
+$__lazy_storage_$_keywordImageProgressHUD
+$__lazy_storage_$_keywordsView
+keywordImageView
+keywordImageContainer
+T@"UIImageView",N,R,VkeywordImageView
+T@"UIView",N,R,VkeywordImageContainer
+keywordCountLabel
+T@"UILabel",N,R,VkeywordCountLabel
+keywordId
+user/keyword/detail
+keywordLabel
+T@"UILabel",N,R,VkeywordLabel
+$__lazy_storage_$_keywordTextLabel
+/social-chat/keyword-assemble
+/api/sns/v2/user/keywords/list
+keywordCount
+keywordList
+/api/sns/v2/user/desc/keywords
+extra_data.desc_keywords_info.desc_keywords_switch
+extra_data.desc_keywords_info.desc_with_placeholder
+extra_data.desc_keywords_info.desc_keywords
+scene_keyword
+pin_note_id
+xhsdiscover://search/result?keyword=%@&source=%@
+search_keyword
+img_bg_searchBar
++[XYMediaPlayerPreLRUController __safeLogWithMsg:keyword:]
+-[XYPlayerAIDataManager __safeLogWithMsg:keyword:]
+keyword: %@, msg: %@
+-[XYPlayerControllerManager __logWithMsg:keyword:]
+-[XYPlayerView(XYChangeScreen) __logWithMsg:keyword:]
+-[XYRedMoviePlayerController __safeLogWithMsg:keyword:]
+[videoId: %@] keyword: %@, msg: %@
+hey_note_id
+Failed to attach search bar to the header. We recommend using `useLayoutEffect` when managing searchBar properties dynamically. 
+/api/sns/v1/live/trailer/query/by_note_id
+note_ids
+pin_note_ids
+just_viewed_note_id
+search&keyword=%@&searchId=%@
+home_note_id
+%@&keyword=%@
+%@?keyword=%@
+xhsdiscover://search/result?source=xhs_ios_spotlight_inappsearch&keyword=%@
+illegal_keywords
+note_target.note_id
+xhsdiscover://search/result?keyword=%@
+page_source=%@&note_id=%@
+source_note_id
+ios_sentry_note_id_tag
+ios_shortcut_top_search_keywords
+keyword_list
+keywordExist
+keyword_exist
+searchTextField
+note_id=%@&&rawdata=%@
+note_id=%@&&note_id=%@&&%@&&cursor=%@
+refer_note_id
+push_note_id
+cache_note_ids
+qqmap://map/search?keyword=%@&center=%f,%f&radius=1000&referer=INFBZ-HHVLA-3JDKI-C3N4R-PQLY6-WGFFV
+origin_note_id
+local_user_id_note_id
+is_hot_keyword
+page_source=videofeed&note_id=%@
+&popupstyle=1&channel_type=%@&note_feed_type=%@&from_note_id=%@
+xhsdiscover://keyword/
+xhsdiscover://user/keyword/detail?user_id=%@&keyword_id=%@&source=personal_homepage
+xhsdiscover://keyword/%@
+local_draft_note_id
+from_note_id
+&related_note_id=%@
+&note_id=%@
+?note_id=%@
+searchTopics(v1) failed, keyword=%@, error=%@
+?from_note_id=%@
+real_keyword
+T@"UISearchBar",&,N,V_searchBar
+Inputkeywordstosearchgroups
+_keywordEnabled
+_searchBarQuery
+T@"NSString",&,N,V_keywordId
+initWithUserId:keyword:noteId:recallers:tabExtra:extra:tabType:
+T@"NSString",C,N,V_keywordId
+T@"NSString",C,N,V_local_user_id_note_id
+keyword
+T@"NSString",C,N,V_searchBarQuery
+searchBar:placeholderDidChange:
+searchBarHeight
+searchBarV2SearchButtonClicked:
+T@"UISearchBar",&,N,V_searchTextField
+T@"UIView",&,N,V_searchTextFieldContainerView
+T@"XYLiveLinkHostSearchBar",&,N,V_searchBar
+T@"XYSearchBar",&,N,V_searchBar
+T@"NSDictionary",&,N,V_keywordsMap
+T@"NSDictionary",C,N,V_keywordsMap
+initViewModelWithModel:keyword:
+initWithModel:searchId:keyword:
+T@"NSString",C,N,V_keyword
+note_id
+requestGoodsSellerWithHostId:page:page_size:keyword:completion:
+searchBarBookmarkButtonClicked:
+searchBarOffset
+searchBarV2TextDidBeginEditing:
+searchResultNotesTabScrollScene
+searchTextField
+T@"XYLiveLinkHostSearchNavBar",&,N,V_searchBarView
+T@"XYPKSearchBar",&,N,V_searchBar
+T@"XYTrackerDebugSearchBar",&,N,V_searchBar
+T@"_TtC11XYSearchBar13XYSearchBarV2",&,N,V_searchBarV2
+TB,N,V_keywordEnabled
+TB,N,V_keywordExist
+XYREnterkeywordsto
+__logWithMsg:keyword:
+__safeLogWithMsg:keyword:
+_gkeyword
+_keyword
+_keywordExist
+_keywordId
+_keywordsMap
+_local_user_id_note_id
+_searchBar
+_searchBarV2
+_searchBarView
+_searchTextField
+_searchTextFieldContainerView
+buildSRLinkWithBaseLink:keyword:dqaContextParams:cardId:
+capa_save_media_rednote_id_watermark
+configureWithAvatarURL:username:keywordCount:
+configureWithThumbnailURL:keyword:isSelected:
+contentHighlightStringWithContent:keyword:highlightColor:
+deeplinkURL
+descAttributeTextWithPoiModel:keyword:highlightColor:
+enterkeywordstosearchchathistory
+fetchRecommendDQAWithImageGuideWords:keyword:
+fetchSearchBothFollowFriendsWithGroupId:keyword:from:pageSize:completionBlock:
+filter_note_id
+followfeedBubbleFrameInfoWithTitle:icon:followFeedTabButton:searchBar:segmentControl:
+initWithModel:userId:searchId:keyword:indexPath:attriTitle:analyticsOrganizerDataSource:
+initWithPopupId:scene:deeplinkURL:onRouteComplete:
+initWithSellerId:placeholder:keyword:source:
+initWithSource:keyword:searchHint:searchId:
+initWithTitle:keyword:searchId:chatId:isGroup:
+initWithVersion:keywordGroups:effects:defaultEffectId:
+keywordCount
+keywordCountLabel
+keywordEnabled
+keywordExist
+keywordGroups
+keywordId
+keywordImageContainer
+keywordImageTapped
+keywordImageView
+keywordLabel
+keywordList
+keywords
+keywordsMap
+loadKeywordImageWithURL:keyword:keywordId:
+local_user_id_note_id
+not_find_try_another_keyword
+quaryGroupWithPageNum:keyword:source:searchId:completion:
+queryHistoryRecordWithUserId:keyword:block:
+rebuildSearchPageDataFromType:keyword:queryFilter:
+reportSearchPoiListRequestWithSuccess:keyword:error:emptyArray:timeCost:firstPage:
+requestNewSearchPOIListWithFromeType:keyword:queryFilter:complete:
+requestWithSearchId:sellerId:keyword:
+requestWithSellerId:keyword:sort:searchId:page:size:pos:
+routeToSearchResultWithSellerId:keyword:searchId:source:
+searchBar
+searchBar:placeholderDidChangeAtIndex:onRound:
+searchBar:selectedScopeButtonIndexDidChange:
+searchBar:shouldChangeTextInRange:replacementText:
+searchBar:shouldChangeTextInRanges:replacementText:
+searchBar:textDidChange:
+searchBarAIModeEnable
+searchBarAIModeI18NSwitchKey
+searchBarAIModeStyleBottomEnable
+searchBarAISelectImage
+searchBarAIUnselectImage
+searchBarBackButtonInsideBackground
+searchBarBackView
+searchBarBgColor
+searchBarBgColorDark
+searchBarBgDarkHex
+searchBarBgHex
+searchBarBgImage
+searchBarBox
+searchBarCancelButtonClicked
+searchBarCancelButtonClicked:
+searchBarCeilingStyle
+searchBarClicked:
+searchBarClickedBlock
+searchBarContainer
+searchBarController
+searchBarDelegate
+searchBarForceFinish
+searchBarIsFirstResponder
+searchBarModel
+searchBarQuery
+searchBarResultsListButtonClicked:
+searchBarRightButtonClicked:
+searchBarSearchAction
+searchBarSearchButtonClicked
+searchBarSearchButtonClicked:
+searchBarSearchSendTrackEvent
+searchBarSearchSendTrackEvent:
+searchBarShouldBeginEditing:
+searchBarShouldClear:
+searchBarShouldEndEditing:
+searchBarTabColor
+searchBarText
+searchBarTextDidBeginEditing:
+searchBarTextDidEndEditing:
+searchBarTranstionView
+searchBarV2
+searchBarV2:shouldChangeTextInRange:replacementText:
+searchBarV2:textDidChange:
+searchBarV2BackButtonClicked:
+searchBarV2Height
+searchBarV2HeightDidChanged:
+searchBarV2ImageTaped:
+searchBarV2RightViewButtonClicked:
+searchBarV2SearchButtonTouchCancelled:
+searchBarV2SearchButtonTouchDown:
+searchBarV2ShouldBeginEditing:
+searchBarV2ShouldClear:
+searchBarV2ShouldEndEditing:
+searchBarV2TextDidEndEditing:
+searchBarView
+searchResultNotesHeaderHeight
+searchTextField:withText:didTouchRightButton:
+searchTextFieldContainerView
+searchTextFieldDidTextChange:
+setInfosWithSearchId:keyword:
+setLocal_user_id_note_id:
+textStorage:selectRangeOffset:keywordRange:
+trackAdsPageDurationWithAppearDuration:adsTrackID:deeplinkURL:
+trackHDRLivePhotoImageInfoWithPosition:note_id:img_file_key:img_url:img_hdr:video_id:video_stream_type:video_stream_types:video_hdr:video_url:video_hdr_switch:img_hdr_switch:
+trackOneboxFilterWithOneBox:searchId:keyword:
+trackerWith:action:searchId:keyword:status:costTime:
+userFollowerWithId:keyword:page:
+userProfile_personalProfileImageTextKeywords_keywordInput
+userProfile_personalProfileKeywords_keywordCount
+
+== recent discover logs ==
+2026-04-06 11:38:11.777 Df discover[54630:35ad54] [com.apple.network:connection] [C797 127.0.0.1:7897 ready parent-flow (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: flow:changed_viability @1.039s
+2026-04-06 11:38:11.777 Df discover[54630:35ad54] [com.apple.network:connection] nw_connection_send_viability_changed_on_nw_queue [C797] viability_changed_handler(true)
+2026-04-06 11:38:11.777 Df discover[54630:35ad54] [com.apple.CFNetwork:Default] Connection 797: connected successfully
+2026-04-06 11:38:11.777 Df discover[54630:35ad54] [com.apple.CFNetwork:Default] Connection 797: TLS handshake complete
+2026-04-06 11:38:11.777 Df discover[54630:35ad54] [com.apple.CFNetwork:Default] Connection 797: ready C(N) E(N)
+2026-04-06 11:38:11.777 Df discover[54630:35ad54] [com.apple.network:connection] [C797] event: client:connection_reused @1.039s
+2026-04-06 11:38:11.777 Df discover[54630:35ad54] [com.apple.network:connection] nw_protocol_socket_notify [C797.1.1.1:4] nw_protocol_notification_type_connection_idle is false
+2026-04-06 11:38:11.777 Df discover[54630:35ad54] [com.apple.CFNetwork:Default] Task <7D6BAD99-DFC2-49F7-B4DB-601B80AB5149>.<49> now using Connection 797
+2026-04-06 11:38:11.777 Df discover[54630:35ad54] [com.apple.CFNetwork:Default] Connection 797: received viability advisory(Y)
+2026-04-06 11:38:11.778 Df discover[54630:35ad54] [com.apple.CFNetwork:Default] Task <7D6BAD99-DFC2-49F7-B4DB-601B80AB5149>.<49> sent request, body S 629
+2026-04-06 11:38:12.112 Df discover[54630:35aa3c] [com.apple.CFNetwork:Default] Task <7D6BAD99-DFC2-49F7-B4DB-601B80AB5149>.<49> received response, status 200 content U
+2026-04-06 11:38:12.112 Df discover[54630:35aa3c] [com.apple.CFNetwork:Default] Task <7D6BAD99-DFC2-49F7-B4DB-601B80AB5149>.<49> done using Connection 797
+2026-04-06 11:38:12.112 Df discover[54630:35aa3c] [com.apple.network:connection] [C797] event: client:connection_idle @1.373s
+2026-04-06 11:38:12.112 Df discover[54630:35aa3c] [com.apple.network:connection] nw_protocol_socket_notify [C797.1.1.1:4] nw_protocol_notification_type_connection_idle is true
+2026-04-06 11:38:12.112 Df discover[54630:35aa3c] [com.apple.CFNetwork:Default] Task <7D6BAD99-DFC2-49F7-B4DB-601B80AB5149>.<49> response ended
+2026-04-06 11:38:12.112 Df discover[54630:35ad54] [com.apple.CFNetwork:Summary] Task <7D6BAD99-DFC2-49F7-B4DB-601B80AB5149>.<49> summary for task success {transaction_duration_ms=1374, response_status=200, connection=797, protocol="h2", domain_lookup_duration_ms=0, connect_duration_ms=1038, secure_connection_duration_ms=1037, private_relay=false, request_start_ms=1040, request_duration_ms=0, response_start_ms=1374, response_duration_ms=0, request_bytes=1829, request_throughput_kbps=56720, response_bytes=179, response_throughput_kbps=4694, cache_hit=true}
+2026-04-06 11:38:12.112 Df discover[54630:35621e] [com.apple.CFNetwork:Default] Task <7D6BAD99-DFC2-49F7-B4DB-601B80AB5149>.<49> finished successfully
+2026-04-06 11:38:19.924 Df discover[54630:274fed] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: <private>, expirationHandler: <__NSMallocBlock__: 0xaf2200960>
+2026-04-06 11:38:19.924 Df discover[54630:274fed] [com.apple.UIKit:BackgroundTask] Reusing background assertion <BKSProcessAssertion: 0xb02a30a00>
+2026-04-06 11:38:19.924 Df discover[54630:274fed] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <private>
+2026-04-06 11:38:19.924 Df discover[54630:274fed] [com.apple.UIKit:BackgroundTask] Created background task <private>.
+2026-04-06 11:38:19.932 Df discover[54630:274fec] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 529
+2026-04-06 11:38:19.933 Df discover[54630:274fec] [com.apple.UIKit:BackgroundTask] Ending task with identifier 529 and description: <private>, _expireHandler: <__NSMallocBlock__: 0xaf2200960>
+2026-04-06 11:38:19.933 Df discover[54630:274fec] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <private> (used by background task with identifier 529: <private>)
+2026-04-06 11:38:26.784 Df discover[54630:35cd00] [com.apple.network:path] nw_path_libinfo_path_check [67C871A0-3AD9-4E8E-A8F8-4DBDA003213E Hostname#2fe54055:0 tcp, legacy-socket, attribution: developer]
+	libinfo check path: <private>
+2026-04-06 11:38:26.784 Df discover[54630:35cd02] [com.apple.network:path] nw_path_libinfo_path_check [55F5B902-9475-457C-A440-B0091AB72114 Hostname#2f2b6fb8:80 tcp, legacy-socket, attribution: developer]
+	libinfo check path: <private>
+2026-04-06 11:38:26.785 Df discover[54630:35cd03] [com.apple.network:path] nw_path_libinfo_path_check [0F3FDBC8-B42A-4C04-9D26-433599EEBA10 Hostname#ff271572:80 tcp, legacy-socket, attribution: developer]
+	libinfo check path: <private>
+2026-04-06 11:38:26.785 Df discover[54630:35cd04] [com.apple.network:path] nw_path_libinfo_path_check [DBE96328-160A-4AB0-A4E4-E9F20E52C11C Hostname#2d13e969:80 tcp, legacy-socket, attribution: developer]
+	libinfo check path: <private>
+2026-04-06 11:38:26.814 Df discover[54630:35cd00] [com.apple.network:path] nw_path_libinfo_path_check [3ED525B2-F781-4F0C-B160-A3471DA0D54D Hostname#a66b4ea1:0 tcp, legacy-socket, attribution: developer]
+	libinfo check path: <private>
+2026-04-06 11:38:27.808 Df discover[54630:35a1f8] [com.apple.network:connection] [C797.1.1 Hostname#f721118c:443 ready proxy (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @17.070s, uuid: 30D59B12-8580-4EB2-912E-B6A4557018A6
+2026-04-06 11:38:27.808 Df discover[54630:35a1f8] [com.apple.network:connection] [C797.1 Hostname#f721118c:443 ready transform (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @17.070s, uuid: 69F6A992-A561-4767-8C9C-6FCE523AF0A8
+2026-04-06 11:38:27.808 Df discover[54630:35a1f8] [com.apple.network:connection] [C797 127.0.0.1:7897 ready parent-flow (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @17.070s, uuid: 69F6A992-A561-4767-8C9C-6FCE523AF0A8
+2026-04-06 11:38:27.808 Df discover[54630:35aa3c] [com.apple.network:] -[NWConcrete_nw_resolver initWithEndpoint:parameters:path:log_str:] [R657] created for Hostname#6814dcfc:0 using: generic, attribution: developer
+2026-04-06 11:38:27.809 Df discover[54630:35a1f8] [com.apple.network:connection] [C797.1 Hostname#f721118c:443 ready transform (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @17.070s, uuid: 69F6A992-A561-4767-8C9C-6FCE523AF0A8
+2026-04-06 11:38:27.809 Df discover[54630:35a1f8] [com.apple.network:connection] [C797 127.0.0.1:7897 ready parent-flow (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @17.070s, uuid: 69F6A992-A561-4767-8C9C-6FCE523AF0A8
+2026-04-06 11:38:27.809 Df discover[54630:35a1f8] [com.apple.network:connection] [C402.1.1 Hostname#8991e267:443 ready proxy (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @6226.327s, uuid: A74ABAC4-E73B-4FEF-B8A6-9D8EDB28937A
+2026-04-06 11:38:27.809 Df discover[54630:35a1f8] [com.apple.network:connection] [C402.1 Hostname#8991e267:443 ready transform (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @6226.327s, uuid: F579C0A3-6AA8-44F5-BBC0-CE2C38B888AB
+2026-04-06 11:38:27.809 Df discover[54630:35a1f8] [com.apple.network:connection] [C402 127.0.0.1:7897 ready parent-flow (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @6226.327s, uuid: F579C0A3-6AA8-44F5-BBC0-CE2C38B888AB
+2026-04-06 11:38:27.810 Df discover[54630:35a1f8] [com.apple.network:connection] [C3.1 Hostname#ced479df:5332 ready resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @44145.543s, uuid: E5A04904-4C83-491D-8442-570F26F85815
+2026-04-06 11:38:27.810 Df discover[54630:35a1f8] [com.apple.network:connection] [C3 IPv4#faa4688b:5332 ready parent-flow (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @44145.543s, uuid: E5A04904-4C83-491D-8442-570F26F85815
+2026-04-06 11:38:27.810 Df discover[54630:35a1f8] [com.apple.network:connection] [C4.1 Hostname#ced479df:5332 ready resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @44145.540s, uuid: E5A04904-4C83-491D-8442-570F26F85815
+2026-04-06 11:38:27.810 Df discover[54630:35a1f8] [com.apple.network:connection] [C4 IPv4#faa4688b:5332 ready parent-flow (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @44145.540s, uuid: E5A04904-4C83-491D-8442-570F26F85815
+2026-04-06 11:38:27.810 Df discover[54630:35a1f8] [com.apple.network:connection] [C402.1 Hostname#8991e267:443 ready transform (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @6226.327s, uuid: F579C0A3-6AA8-44F5-BBC0-CE2C38B888AB
+2026-04-06 11:38:27.810 Df discover[54630:35a1f8] [com.apple.network:connection] [C402 127.0.0.1:7897 ready parent-flow (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @6226.327s, uuid: F579C0A3-6AA8-44F5-BBC0-CE2C38B888AB
+2026-04-06 11:38:27.812 Df discover[54630:35a1f8] [com.apple.network:] nw_resolver_set_update_handler_block_invoke [R657] started
+2026-04-06 11:38:27.829 Df discover[54630:35cd00] [com.apple.network:path] nw_path_libinfo_path_check [499B66C1-A2D9-49FA-8D08-A01628CE7B7F Hostname#9b87c680:0 tcp, legacy-socket, attribution: developer]
+	libinfo check path: <private>
+2026-04-06 11:38:28.105 Df discover[54630:35cd00] [com.apple.network:path] nw_path_libinfo_path_check [C2134238-5BD8-4810-8890-F76726695CFB Hostname#ab734c0a:0 tcp, legacy-socket, attribution: developer]
+	libinfo check path: <private>
+2026-04-06 11:38:28.151 Df discover[54630:35cd00] [com.apple.network:path] nw_path_libinfo_path_check [F6396520-F05A-4208-8B82-6BE879BAA000 Hostname#6894cc05:0 tcp, legacy-socket, attribution: developer]
+	libinfo check path: <private>
+2026-04-06 11:38:28.193 Df discover[54630:35cd00] [com.apple.network:path] nw_path_libinfo_path_check [1AB85E31-B8D7-45AB-B6FA-2238D866468F Hostname#1ec5895a:0 tcp, legacy-socket, attribution: developer]
+	libinfo check path: <private>
+2026-04-06 11:38:28.222 Df discover[54630:35cd00] [com.apple.network:path] nw_path_libinfo_path_check [73872936-79E1-4052-B8F0-AA88865624AE Hostname#84b1ff1c:0 tcp, legacy-socket, attribution: developer]
+	libinfo check path: <private>
+2026-04-06 11:38:28.257 Df discover[54630:35cd00] [com.apple.network:path] nw_path_libinfo_path_check [D627F59D-C2F6-4D7D-BA0C-3FAE0F819B87 Hostname#69521fd9:0 tcp, legacy-socket, attribution: developer]
+	libinfo check path: <private>
+2026-04-06 11:38:28.296 Df discover[54630:35cd00] [com.apple.network:path] nw_path_libinfo_path_check [CFB1D915-D2A5-423E-9130-9AFFDC39DC6A Hostname#35db09cd:0 tcp, legacy-socket, attribution: developer]
+	libinfo check path: <private>
+2026-04-06 11:38:29.910 Df discover[54630:35621f] [com.apple.network:connection] [C797.1.1 Hostname#f721118c:443 ready proxy (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @19.172s, uuid: 30D59B12-8580-4EB2-912E-B6A4557018A6
+2026-04-06 11:38:29.910 Df discover[54630:35621f] [com.apple.network:connection] [C797.1 Hostname#f721118c:443 ready transform (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @19.172s, uuid: 69F6A992-A561-4767-8C9C-6FCE523AF0A8
+2026-04-06 11:38:29.910 Df discover[54630:35621f] [com.apple.network:connection] [C797 127.0.0.1:7897 ready parent-flow (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @19.172s, uuid: 69F6A992-A561-4767-8C9C-6FCE523AF0A8
+2026-04-06 11:38:29.911 Df discover[54630:35ad54] [com.apple.network:] -[NWConcrete_nw_resolver initWithEndpoint:parameters:path:log_str:] [R658] created for Hostname#6814dcfc:0 using: generic, attribution: developer
+2026-04-06 11:38:29.911 Df discover[54630:35621f] [com.apple.network:connection] [C797.1 Hostname#f721118c:443 ready transform (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @19.173s, uuid: 69F6A992-A561-4767-8C9C-6FCE523AF0A8
+2026-04-06 11:38:29.911 Df discover[54630:35621f] [com.apple.network:connection] [C797 127.0.0.1:7897 ready parent-flow (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @19.173s, uuid: 69F6A992-A561-4767-8C9C-6FCE523AF0A8
+2026-04-06 11:38:29.911 Df discover[54630:35621f] [com.apple.network:connection] [C402.1.1 Hostname#8991e267:443 ready proxy (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @6228.429s, uuid: A74ABAC4-E73B-4FEF-B8A6-9D8EDB28937A
+2026-04-06 11:38:29.911 Df discover[54630:35621f] [com.apple.network:connection] [C402.1 Hostname#8991e267:443 ready transform (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @6228.429s, uuid: F579C0A3-6AA8-44F5-BBC0-CE2C38B888AB
+2026-04-06 11:38:29.911 Df discover[54630:35621f] [com.apple.network:connection] [C402 127.0.0.1:7897 ready parent-flow (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @6228.429s, uuid: F579C0A3-6AA8-44F5-BBC0-CE2C38B888AB
+2026-04-06 11:38:29.912 Df discover[54630:35621f] [com.apple.network:connection] [C3.1 Hostname#ced479df:5332 ready resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @44147.645s, uuid: E5A04904-4C83-491D-8442-570F26F85815
+2026-04-06 11:38:29.912 Df discover[54630:35621f] [com.apple.network:connection] [C3 IPv4#faa4688b:5332 ready parent-flow (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @44147.645s, uuid: E5A04904-4C83-491D-8442-570F26F85815
+2026-04-06 11:38:29.912 Df discover[54630:35621f] [com.apple.network:connection] [C4.1 Hostname#ced479df:5332 ready resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @44147.642s, uuid: E5A04904-4C83-491D-8442-570F26F85815
+2026-04-06 11:38:29.912 Df discover[54630:35621f] [com.apple.network:connection] [C4 IPv4#faa4688b:5332 ready parent-flow (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @44147.642s, uuid: E5A04904-4C83-491D-8442-570F26F85815
+2026-04-06 11:38:29.912 Df discover[54630:35621f] [com.apple.network:connection] [C402.1 Hostname#8991e267:443 ready transform (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @6228.429s, uuid: F579C0A3-6AA8-44F5-BBC0-CE2C38B888AB
+2026-04-06 11:38:29.912 Df discover[54630:35621f] [com.apple.network:connection] [C402 127.0.0.1:7897 ready parent-flow (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, proxy, LQM: good)] event: path:satisfied_change @6228.429s, uuid: F579C0A3-6AA8-44F5-BBC0-CE2C38B888AB
+2026-04-06 11:38:29.912 Df discover[54630:35621f] [com.apple.network:] nw_resolver_set_update_handler_block_invoke [R658] started
